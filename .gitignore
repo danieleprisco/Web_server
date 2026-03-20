@@ -1,0 +1,7 @@
+# Ignora gli eseguibili compilati
+Web_server
+a.out
+*.o
+
+# Ignora i file di sistema di macOS
+.DS_Store
